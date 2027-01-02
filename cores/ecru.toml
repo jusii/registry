@@ -6,15 +6,15 @@ maintainer = "chrisgleissner"
 repository = "chrisgleissner/ecru"
 
 [t50]
-version = "2027.1.1"
-url = "https://github.com/chrisgleissner/ecru/releases/download/ecru-20270101/ecru.cor"
+version = "2027.1.2"
+url = "https://github.com/chrisgleissner/ecru/releases/download/ecru-20270102/ecru.cor"
 size = 3542469
-sha256 = "f0bf66f06cb924ffaaaebac563451d0a55758e564bd062d83d17feecb6a805bb"
+sha256 = "c80c70e616c909bdd5a98e8e6362013f19bdb08d1fed40a3b77ab8b48260a10b"
 idcode = "0362c093"
 
 [t100]
-version = "2027.1.1"
-url = "https://github.com/chrisgleissner/ecru/releases/download/ecru-20270101/ecru_100T.cor"
+version = "2027.1.2"
+url = "https://github.com/chrisgleissner/ecru/releases/download/ecru-20270102/ecru_100T.cor"
 size = 5176247
-sha256 = "6eae8b4036741293c70f4a8ed0e3133e40e93e4b8715b05f3b8985d47b6ade47"
+sha256 = "a4b02bf620d639546054ec69c4520066856acb6fd941927f18ec0cddfd573bcc"
 idcode = "03631093"
